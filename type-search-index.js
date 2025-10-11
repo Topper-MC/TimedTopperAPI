@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"me.hsgamer.timedtopper.api.event","l":"HolderResetEvent"},{"p":"me.hsgamer.timedtopper.api.data","l":"TimedData"},{"p":"me.hsgamer.timedtopper.api","l":"TimedTopperAPI"},{"p":"me.hsgamer.timedtopper.api.data","l":"TimeRange"}];updateSearchResults();
